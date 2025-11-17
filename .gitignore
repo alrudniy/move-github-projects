@@ -1,0 +1,32 @@
+# --- Virtual environments ---
+venv/
+.env/
+.venv/
+
+# --- Python cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- VS Code ---
+.vscode/
+
+# --- Environment files ---
+*.env
+*.env.*
+
+# --- Build / distribution ---
+build/
+dist/
+*.egg-info/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Logs ---
+*.log
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
